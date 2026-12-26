@@ -27,6 +27,7 @@ mtu-net.ru    # MTU-Intel, Moscow ISP; listed by mailchecker, disposable/disposa
 sanook.com    # Sanook, Thai portal with webmail; listed by disposable/disposable, groundcat
 51.com        # 51.com, Chinese portal with webmail; listed by mailchecker, disposable/disposable
 sdf.org       # SDF Public Access UNIX System (since 1987), member mailboxes; listed by mailchecker, wesbos, disposable/disposable
+xmail.com     # Xmail webmail, phone verification at signup (disposable/disposable mailservices.json); listed by amieiro, mailchecker, wesbos, unkn0w (2026-12-26)
 
 # --- Paid mailbox providers ---
 # Source: disposable/disposable `mailservices.json` (MIT), every host of an entry
